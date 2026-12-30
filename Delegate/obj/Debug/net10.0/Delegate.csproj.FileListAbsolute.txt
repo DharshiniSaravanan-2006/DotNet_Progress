@@ -1,0 +1,15 @@
+D:\DotNetTraining\Delegate\obj\Debug\net10.0\Delegate.GeneratedMSBuildEditorConfig.editorconfig
+D:\DotNetTraining\Delegate\obj\Debug\net10.0\Delegate.AssemblyInfoInputs.cache
+D:\DotNetTraining\Delegate\obj\Debug\net10.0\Delegate.AssemblyInfo.cs
+D:\DotNetTraining\Delegate\obj\Debug\net10.0\Delegate.csproj.CoreCompileInputs.cache
+D:\DotNetTraining\Delegate\bin\Debug\net10.0\Delegate.exe
+D:\DotNetTraining\Delegate\bin\Debug\net10.0\Delegate.deps.json
+D:\DotNetTraining\Delegate\bin\Debug\net10.0\Delegate.runtimeconfig.json
+D:\DotNetTraining\Delegate\bin\Debug\net10.0\Delegate.dll
+D:\DotNetTraining\Delegate\bin\Debug\net10.0\Delegate.pdb
+D:\DotNetTraining\Delegate\obj\Debug\net10.0\Delegate.dll
+D:\DotNetTraining\Delegate\obj\Debug\net10.0\refint\Delegate.dll
+D:\DotNetTraining\Delegate\obj\Debug\net10.0\Delegate.pdb
+D:\DotNetTraining\Delegate\obj\Debug\net10.0\Delegate.genruntimeconfig.cache
+D:\DotNetTraining\Delegate\obj\Debug\net10.0\ref\Delegate.dll
+D:\DotNetTraining\Delegate\obj\Debug\net10.0\Delegate.csproj.Up2Date
